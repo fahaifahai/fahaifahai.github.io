@@ -1,0 +1,10 @@
+body{margin:0;background:#fff;color:#14231f;font:17px/1.6 -apple-system,system-ui,sans-serif}
+header{background:#0f3d34;color:#fff;padding:40px 20px}
+header h1{margin:0;font-size:32px;line-height:1.2}
+header p{margin:8px 0 0;color:#c9efdc}
+.wrap{max-width:680px;margin:0 auto}
+main{padding:12px 20px 60px}
+h2{font-size:21px;margin:34px 0 8px}
+a{color:#0f6b56}
+footer{border-top:1px solid #dfe7e3;padding:20px;font-size:15px;color:#566a63}
+footer a{margin-right:16px}
